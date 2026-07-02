@@ -1,9 +1,9 @@
 # Learning MERN from TuteDude
 [Markdown Basics](https://www.markdownguide.org/basic-syntax/)
 
-## TASK : CSS - Unites, Box Model, Fonts
+## TASK : CSS - Laundry Service Hero Section
 ```
-Created a responsive webpage display usage of Box Model.
+Design and implemented the Hero Section of the web application for the laundry service
 ```
 
 * Using HTML5 symantics layout for the page
@@ -14,6 +14,9 @@ Created a responsive webpage display usage of Box Model.
     * Header tag
     * Image tag
     * Button tag
+    * P tag
+    * A tag
+    * H2 tag
     * Footer tag
 
 ## Viewing the webpage
@@ -25,6 +28,10 @@ Created a responsive webpage display usage of Box Model.
 
 ## About the webpage
 
+**Header Menu**
+
+Responsive menu with 3 section : logo, menu and user action (Username)
+
 **HERO Section**
 
-Responsive Section with image and button with Box Model implemented
+Hero Section of the web application for the laundry service
