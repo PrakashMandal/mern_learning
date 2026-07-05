@@ -1,9 +1,9 @@
 # Learning MERN from TuteDude
 [Markdown Basics](https://www.markdownguide.org/basic-syntax/)
 
-## TASK : CSS - Laundry Service Hero Section
+## TASK : CSS - Develop Laundry mart Login Page using flex
 ```
-Design and implemented the Hero Section of the web application for the laundry service
+Develop a user interface for a login page that aims to provide a visually appealing and user-friendly experince to individuals attempting to log in to a system.
 ```
 
 * Using HTML5 symantics layout for the page
@@ -16,7 +16,7 @@ Design and implemented the Hero Section of the web application for the laundry s
     * Button tag
     * P tag
     * A tag
-    * H2 tag
+    * H1 tag
     * Footer tag
 
 ## Viewing the webpage
