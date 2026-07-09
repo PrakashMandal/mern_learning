@@ -16,7 +16,7 @@ Develop a responsive page for the Laundry APP from Task - 5
     * Button tag
     * P tag
     * A tag
-    * H2 tag
+    * H1 tag
     * Footer tag
 
 ## Viewing the webpage

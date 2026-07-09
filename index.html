@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap"
         rel="stylesheet">
 
     <!-- External CSS -->
@@ -18,21 +18,7 @@
 
 <body>
     <header>
-        <!-- LOGO -->
-        <div id="site-logo">
-            <img src="images/logo.png" alt="logo" width="100">
-        </div>
-        <!-- Menu -->
-        <div id="main-menu">
-            <a class="menu-item active google-sans-font" href="#">Home</a>
-            <a class="menu-item google-sans-font" href="#">Service</a>
-            <a class="menu-item google-sans-font" href="#">About Us</a>
-            <a class="menu-item google-sans-font" href="#">Contact Us</a>
-        </div>
-        <!-- User actions -->
-        <div id="user-action">
-            <a class="account google-sans-font" href="#">Username</a>
-        </div>
+        <!-- Blank header to follow the symantics -->
     </header>
 
     <div id="main-content" class="sn-pro-font">
@@ -45,11 +31,21 @@
                     and rediscover of your clothes today! </p>
                 <button class="book-service" type="button">Book a service today!</button>
             </div>
-            <div id="banner">
-                <img src="images/hero-image.png" alt="hero-image">
+            <div id="login-form">
+                <h1 class="lato-black">Hello Again!</h1>
+                <p class="sn-pro-font">Welcome back! we missed you!</p>
+                <form action="">
+                    <label class="google-sans-font" for="email">Email</label>
+                    <input type="email" name="email" id="email" placeholder="Emailid@site.com">
+                    <label class="google-sans-font" for="password">Password</label>
+                    <input type="password" name="password" id="password" placeholder="Password">
+                    <a id="forget_password" class="google-sans-font" href="#">Forget Password</a>
+                    <button id="login" class="sn-pro-font" type="button">Login</button>
+                </form>
+                <p>Not a member? <a href="#">Register Now</a></p>
             </div>
-        </section>
-    </div>
+        </div>
+    </section>
     <footer>
         <!-- Blank footer to follow the symantics-->
     </footer>
