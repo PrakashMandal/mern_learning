@@ -1,9 +1,9 @@
 # Learning MERN from TuteDude
 [Markdown Basics](https://www.markdownguide.org/basic-syntax/)
 
-## TASK : CSS - Laundry Service Hero Section
+## TASK : CSS - Laundry Services Responsive Issue
 ```
-Design and implemented the Hero Section of the web application for the laundry service
+Develop a responsive page for the Laundry APP from Task - 5
 ```
 
 * Using HTML5 symantics layout for the page
@@ -30,7 +30,7 @@ Design and implemented the Hero Section of the web application for the laundry s
 
 **Header Menu**
 
-Responsive menu with 3 section : logo, menu and user action (Username)
+Responsive ( Large Screen, Table and Mobile ) menu with 3 section : logo, menu and user action (Username)
 
 **HERO Section**
 

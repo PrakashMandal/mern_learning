@@ -38,16 +38,58 @@ body {
     background: #fff;
 }
 
+/* Media Queries */
+
+/* Tablets  Screen (  )*/
+@media (width>451px) and (width<1024px) {
+
+    #content h2 {
+    font-size: 2em !important;
+    color: #4b5b67;
+}
+
+}
+
+/* Mobile Phones */
+@media (width<450px) {
+
+    #main-menu {
+        width: 40% !important;
+    }
+
+    #main-menu a.menu-item.google-sans-font {
+        display: none;
+    }
+
+    #hero-section {
+        padding: 5vh 5vw;
+        display: flex;
+        flex-direction: column;
+    }
+
+    #hero-section>div {
+        width: 100% !important;
+    }
+
+    #content h2 {
+    font-size: 2em !important;
+    color: #4b5b67;
+}
+
+}
+
+/* Styles */
+
 header {
     width: 100%;
     position: fixed;
-    top: 0;
+    top: 5px;
     background-color: #fff;
 }
 
 header>div {
     display: inline-block;
-    padding: 2vw 1vh;
+    padding: 2vh 2vw;
     vertical-align: middle;
     text-align: center;
 }
@@ -79,9 +121,11 @@ header>div {
     text-shadow: 2px 2px 5px #5d5a5aa5;
     white-space: nowrap;
 }
+
 .menu-item:last-of-type {
     padding-right: 0px;
 }
+
 .menu-item.active,
 .menu-item:hover {
     font-weight: 800;
@@ -101,7 +145,7 @@ header>div {
 }
 
 #main-content {
-    margin-top: 21vh;
+    margin-top: 12vh;
 }
 
 #hero-section {
