@@ -1,9 +1,9 @@
 # Learning MERN from TuteDude
 [Markdown Basics](https://www.markdownguide.org/basic-syntax/)
 
-## TASK : CSS - Develop Laundry mart Login Page using flex
+## TASK : CSS - Laundry Services Responsive Issue
 ```
-Develop a user interface for a login page that aims to provide a visually appealing and user-friendly experince to individuals attempting to log in to a system.
+Develop a responsive page for the Laundry APP from Task - 5
 ```
 
 * Using HTML5 symantics layout for the page
@@ -30,7 +30,7 @@ Develop a user interface for a login page that aims to provide a visually appeal
 
 **Header Menu**
 
-Responsive menu with 3 section : logo, menu and user action (Username)
+Responsive ( Large Screen, Table and Mobile ) menu with 3 section : logo, menu and user action (Username)
 
 **HERO Section**
 
