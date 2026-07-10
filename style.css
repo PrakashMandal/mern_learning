@@ -44,9 +44,9 @@ body {
 @media (width>451px) and (width<1024px) {
 
     #content h2 {
-    font-size: 2em !important;
-    color: #4b5b67;
-}
+        font-size: 2em !important;
+        color: #4b5b67;
+    }
 
 }
 
@@ -72,9 +72,9 @@ body {
     }
 
     #content h2 {
-    font-size: 2em !important;
-    color: #4b5b67;
-}
+        font-size: 2em !important;
+        color: #4b5b67;
+    }
 
 }
 
