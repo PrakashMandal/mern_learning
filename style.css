@@ -53,12 +53,47 @@ body {
 /* Mobile Phones */
 @media (width<450px) {
 
+    #site-logo img {
+        width: 60px !important;
+    }
+
     #main-menu {
-        width: 40% !important;
+        width: 25% !important;
     }
 
     #main-menu a.menu-item.google-sans-font {
         display: none;
+    }
+
+    #user-action {
+        float: right;
+        width: 50% !important;
+        padding: 4vh 3vw;
+    }
+
+    #user-action img.mobile-menu {
+        display: inline !important;
+        vertical-align: middle;
+        width: 35px;
+        height: auto;
+        margin: 0 1vw;
+    }
+
+    #user-action img.mobile-menu:focus+#mobile-menu {
+        display: flex !important;
+        background-color: #000;
+        color: #fff !important;
+        height: 100vh;
+        width: 50vw;
+        position: absolute;
+        top: 0px;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    #user-action #mobile-menu .menu-item {
+        margin: 1vh 0;
+        color: #fff;
     }
 
     #hero-section {
@@ -83,7 +118,7 @@ body {
 header {
     width: 100%;
     position: fixed;
-    top: 5px;
+    top: 0px;
     background-color: #fff;
 }
 
@@ -129,6 +164,11 @@ header>div {
 .menu-item.active,
 .menu-item:hover {
     font-weight: 800;
+}
+
+#user-action img.mobile-menu,
+#user-action #mobile-menu {
+    display: none;
 }
 
 #user-action .account {
