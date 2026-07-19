@@ -1,9 +1,9 @@
 # Learning MERN from TuteDude
 [Markdown Basics](https://www.markdownguide.org/basic-syntax/)
 
-## TASK : CSS - Laundry Services Responsive Issue
+## TASK : CSS - Laundry Services Hamburger Menu in Mobile
 ```
-Develop a responsive page for the Laundry APP from Task - 5
+Develop a Hamburger Menu for the mobile view of the Laundry Web App.
 ```
 
 * Using HTML5 symantics layout for the page
@@ -28,9 +28,9 @@ Develop a responsive page for the Laundry APP from Task - 5
 
 ## About the webpage
 
-**Header Menu**
+**Mobile Hamburger Menu**
 
-Responsive ( Large Screen, Table and Mobile ) menu with 3 section : logo, menu and user action (Username)
+Responsive hamburger Menu without JS ( Mobile ) menu
 
 **HERO Section**
 
