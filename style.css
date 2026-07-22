@@ -221,14 +221,11 @@ header>div {
     background-color: #30b4ff;
     color: #fff;
     font-weight: 600;
+    transition: transform 0.75s ease;
 }
 
 .book-service:hover {
-    border: 2px solid #30b4ff;
-    background-color: #fff;
-    color: #30b4ff;
-    font-weight: 500;
-    font-size: large;
+    transform: scale(1.1) rotate(-10deg);
 }
 
 #banner {
